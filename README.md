@@ -9,7 +9,7 @@ I'm a Developer focused on creating modern and functional interfaces. I have exp
 
 ### 🌐 Languages
 * **Portuguese:** Native (Nativo).
-* **English:** Intermediate (Mediano) — *I can read, write, and communicate well for technical documentation and development.*
+* **English:** Intermediate — *I can read, write, and communicate well for technical documentation and development.*
 
 ### 🚀 Let's Connect!
 * **GitHub:** [Profile](https://github.com/DimmlyDev)
