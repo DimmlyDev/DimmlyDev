@@ -13,6 +13,7 @@ I'm a Developer focused on creating modern and functional interfaces. I have exp
 
 ### 🚀 Let's Connect!
 * **GitHub:** [Profile](https://github.com/DimmlyDev)
+* **Discord:** @saldevdm_76963
 
 ---
 *"Turning complex code into elegant design."*
