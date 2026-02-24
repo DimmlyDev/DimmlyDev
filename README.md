@@ -12,7 +12,7 @@ I'm a Developer focused on creating modern and functional interfaces. I have exp
 * **English:** Intermediate (Mediano) — *I can read, write, and communicate well for technical documentation and development.*
 
 ### 🚀 Let's Connect!
-* **GitHub:** [https://github.com/DimmlyDev]
+* **GitHub:** [Profile](https://github.com/DimmlyDev)
 
 ---
 *"Turning complex code into elegant design."*
